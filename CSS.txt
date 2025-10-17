@@ -1,0 +1,12 @@
+CSS
+
+Criar pasta Aula css
+Abrir-lá no VSC
+Criar pasta CSS
+Criar arquivo index.html (fora da pasta CSS)
+
+Div's -> divisão no html; estilizar algo isolado
+ex.: alinhar texto;
+
+- Tudo o que tiver "." é uma classe no CSS;
+- Tudo o que não tiver "." é uma tag;

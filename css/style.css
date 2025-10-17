@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, Helvetica, sans-serif; /*Altera a fonte da tag */
+    background-color: #e9ecef; /*Altera a cor de fundo da págins*/
+    color: #333; /*Altera a cor padrão do texto*/
+    line-height: 1.6; /*Altera o espaço entre linhas*/
+}
+
+h1 {
+    color: #0056b3;
+    margin-bottom: 25px; /*Espaço abaixo do título*/
+    text-align: center; /*Alinhamento do texto*/
+    font-size: 32px; /*Tamnho da fonte*/
+}
+
+h2 {
+    color: #0a58ca;
+    margin-top: 40px; /*Espaço de margem acima*/
+    margin-bottom: 15px;
+    border-left: 5px solid #0a58ca; /*Borda a esquerda*/
+    padding-left: 10px; /*Distância entre o texto e a barra*/
+    font-size: 24px; 
+}
+
+h3 {
+    color: #333;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+code {
+    background-color: #e9ecef;
+    padding: 3px 6px; /*Espaço interno*/
+    border-radius: 4px; /*Cantos arredondados*/
+    font-family: 'Courier New', monospace;
+    font-size: 15px;
+    display: inline-block; /*Ocupa apenas o espaço necessário e 
+                            deixa o conteúdo em linha*/
+}
+
+.exemplo {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px; /*Espaço interno*/
+    margin: 20px 0; /*Espaço externo vertical*/
+    border-radius: 8px;
+    box-shadow: 1px 2px 8px rgba(0,0,0,0.1); /*Sombra*/
+}
+
+hr {
+    margin: 30px 0; /*Espaço acima e abaixo*/
+    border: none; /*Remove a borda padrão*/
+    border-top: 2px dashed #ccc; /*Linha superior tracejada*/
+}
+
+* { /*Realiza o rest do arquivo (tira todo o padrão)*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1000px; /*Largura máxima*/
+    margin: 0 auto; /*Centraliza horizontalmente*/
+    padding: 30px; /*Espaço interno entre o conteúdo e a borda do container*/
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
